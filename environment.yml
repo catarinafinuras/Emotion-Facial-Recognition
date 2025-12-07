@@ -1,0 +1,23 @@
+name: emotion_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Python Version
+  - python=3.11
+
+  # Core Libraries
+  - numpy=1.24.4
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scipy
+  - scikit-image  # Provides skimage.feature (hog, local_binary_pattern)
+  - pillow        # A common dependency for image processing libraries
+  - pip
+  - pyfume
+
+  # Computer Vision (Installed via pip for better compatibility with newer Python versions)
+  - pip:
+    - opencv-python  # Provides the cv2 module
